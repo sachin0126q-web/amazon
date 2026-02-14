@@ -1,0 +1,442 @@
+*{
+    margin: 0px;
+    font-family: Arial;
+    /* border: border-box; */
+    
+}
+ main{
+    height: 1250px;
+}
+
+.navbar{
+    height: 60px;
+    width: 1254.5px;
+    background-color: #06171f;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    
+}
+
+.nav{
+    height: 50px;
+    width: 135px;
+}
+
+.logaa{
+    height: 50px;
+    width: 135px;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+    justify-content: center;
+    font-size: 14px;
+}
+
+.loga{
+    height: 35px;
+    width: 105px;
+    border-radius: 4px;
+    background-color: black;
+    margin-top: 5px;
+}
+
+.bordar{
+    border: 1px solid transparent;
+}
+
+.bordar:hover{
+    border: 1px solid white;
+    border-radius: 4px;
+}
+/* this is adersse */
+
+.add{
+    color: white;
+    height: 50px;
+    width: 129px;
+    text-decoration: none;
+    text-align: center;
+    
+}
+
+.deliver{
+    font-size: 10px;
+    height: 10px;
+    text-align: center;
+    display: inline-block;
+    padding-right: 22px;
+}
+#loc{
+    padding-top: 7px;
+     display: inline-block;
+}
+
+.india{
+    font-weight: bold;
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+/* this is select */
+
+.sel{
+    height: 60px;
+    width: 385px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.select{
+    height: 40px;
+    width: 52px;
+    text-align: center;
+    border: 0px;
+    border-radius:4px 0px 0px 4px;
+    border-right: 0.5px solid rgb(41, 40, 40);
+   
+}
+
+.search{
+    height: 40px;
+    width: 285px;
+    border: 0px;
+    margin: 0px;
+}
+
+.sion{
+    height: 40px;
+    width: 45px;
+    background-color: #dd9d55;
+    border: 0px;
+    border-radius:0px 4px 4px 0px;
+}
+
+/* this is account */
+.acc{
+    height: 50px;
+    width: 122px;
+    color: white;
+    text-decoration: none;
+    
+}
+
+.hello{
+    font-size: 12px;
+    padding-left:13px;
+    padding-top: 10px;
+}
+
+.lists{
+    font-weight: bold;
+    font-size: 14px;
+    padding-left:13px ;
+}
+
+/* this is order retuns */
+
+.ord{
+    height: 50px;
+    color: white;
+    text-decoration: none;
+    width: 76px;
+}
+
+.ret{
+    font-size: 12px;
+    padding-top: 10px;
+    padding-left: 12px;
+}
+
+.or{
+    font-size: 14px;
+    font-weight: bold;
+    padding-left: 12px;
+}
+
+/* this ia cart */
+
+.cart{
+     height: 50px;
+     width: 84px;
+     color: white;
+     text-decoration: none;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+}
+
+.ca{
+    font-weight: bold;
+    padding-top: 15px;
+}
+
+/* this is navbar2 */
+
+.navbar2{
+    height: 40px;
+     width: 1254.5px;
+    background-color: #303c4f;
+    display: flex;
+}
+
+.all{
+    height: 38px;
+    width: 58px;
+    display: flex;
+    justify-content: center;
+    margin-left: 20px;
+}
+
+.aAll{
+    color: white;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+} 
+
+.allp1{
+    font-size: 19px;
+}
+
+/* this is today's deal */
+
+.today{
+    width: 100px;
+    color: white;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 70px;
+}
+
+/* <!-- this is customer --> */
+
+.customer{
+    color: white;
+    text-decoration: none;
+    width: 133px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 10px;
+}
+
+/* this is registry */
+
+.registry{
+    color: white;
+    text-decoration: none; 
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 70px;
+    margin-left: 10px;
+}
+
+/* <!-- this is gift --> */
+
+.gift{
+    color: white;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 70px;
+    margin-left: 10px;
+}
+
+/* this is sell */
+
+.sell{
+    color: white;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    margin-left: 10px;
+}
+/* this is shop */
+
+.shop{
+    color: white;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 200px;
+    margin-left: 400px;
+}
+
+/* this is main section */
+
+.imag1{
+    height: 501.8px;
+    
+
+}
+
+ /* this is you on amazon */
+
+ .youonamazon{
+    height: 40px;
+    background-color: white;
+    color: black;
+    position: absolute;
+    top: 350px;
+    left: 115px;
+    width: 1030px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+ .amazonin{
+    color: #419180;
+    text-decoration: none;
+}
+
+/* this is shoping */
+.shoping{
+    background-color: #e1e3e2;
+    position: absolute;
+    top: 500px;
+    width: 1254.48px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.clothes{
+    background-color: white;
+    width: 263px;
+    height: 360px;  
+    margin-left: 40px;
+    margin-top: 20px;
+   
+}
+
+.imag2{
+    height: 245px;
+    width: 243px;
+    padding-left: 10px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.clothep1{
+    font-size: 20px;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-left: 10px;
+}
+
+.colsee{
+    color: #419180;
+    text-decoration: none;
+    margin-left: 10px;
+}
+
+/* this is view */
+
+.vimore{
+    height: 50px;
+    border: 1px solid rgb(129, 128, 128);
+    width: 1175px;
+    margin-left: 38px;
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+    margin-bottom: 20px;
+}
+
+.via1{
+    text-decoration: none;
+    color: #4069a2;
+    
+}
+
+/* this is footer area */
+
+
+.backdiv{
+    height: 50px;
+     width: 1254.5px;
+    background-color: #3f5464;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+   text-decoration: none;
+}
+
+/* <!-- this is footer inf--> */
+
+.infdiv{
+    height: 400px;
+     width: 1254.5px;
+    background-color: #1a3040;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.infdiv2{
+    color: white;
+    width: 250px;
+}
+
+.infdiv2a{
+    color: white;
+    text-decoration: none;
+    display: block;
+    margin-top: 10px;
+}
+
+/* this is footer loga */
+
+.footerloga{
+    height: 70px;
+     width: 1254.5px;
+    background-color: #1a3040;
+    border-top: 1px solid #4f4f50;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.footerlogaa{
+    background-image: url(/amazon/imag00.png);
+    height: 70px;
+    width: 130px;
+    background-size: cover;
+    background-color: #1a3040;
+}
+
+/* this is the end */
+
+.theend{
+    height: 90px;
+     width: 1254.5px;
+    background-color: #06171f;
+    color: white;
+    text-align: center;
+}
+
+.enddiv{
+    padding-top: 25px;
+}
+.enda{
+    text-decoration: none;
+    color: white;
+    padding: 20px;
+}
+
+.endp{
+    margin-top: 10px;
+}
